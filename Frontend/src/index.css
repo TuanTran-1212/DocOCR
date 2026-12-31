@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap");
+@import 'tailwindcss';
+@theme { 
+  --font-sans: "Be Vietnam Pro", Arial, sans-serif;
+
+  --color-primary: #1765d1;
+  --color-primary-hover: #0d56ba;
+  --color-secondary: #45546b;
+  --color-secondary-hover: #edf2f7;
+  --color-primary-soft: #d6e3ff;
+  --color-page: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-sidebar: #f8f9fa;
+  --color-line: #dee2e6;
+  --color-line-strong: #ced4da;
+  --color-ink: #1d2939;
+  --color-ink-muted: #6c757d;
+  --color-danger: #dc3545;
+  --color-danger-soft: #fbeaec;
+
+  --color-st-uploaded-bg: #e9ecef;
+  --color-st-uploaded-fg: #495057;
+  --color-st-processing-bg: #dbeafe;
+  --color-st-processing-fg: #1d4ed8;
+  --color-st-pending-bg: #ffedd5;
+  --color-st-pending-fg: #c2410c;
+  --color-st-confirmed-bg: #dcfce7;
+  --color-st-confirmed-fg: #15803d;
+  --color-st-failed-bg: #fee2e2;
+  --color-st-failed-fg: #b91c1c;
+
+  --color-cf-high-bg: #dcfce7;
+  --color-cf-high-fg: #15803d;
+  --color-cf-mid-bg: #fef9c3;
+  --color-cf-mid-fg: #a16207;
+  --color-cf-low-bg: #fee2e2;
+  --color-cf-low-fg: #b91c1c;
+
+  --radius-ctl: 0.375rem;
+  --spacing-row: 44px; /*row table*/
+  --spacing-navbar: 56px;
+  --spacing-sidebar: 200px;
+  --container-content: 100rem;
+
+  --spacing-sidebar-collapsed: 3rem;
+}
+
+:root {
+  --chart-1: #1765d1;
+  --chart-2: #0f766e;
+  --chart-3: #b45309;
+  --chart-4: #6d28d9;
+  --chart-5: #adb5bd;
+}
+
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  /* outline-offset: 1px; */
+}
